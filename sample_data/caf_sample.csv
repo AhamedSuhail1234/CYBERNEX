@@ -1,0 +1,9 @@
+Operator: Fake Telecom Ltd
+Report: Synthetic CAF Sample
+
+CAF ID,Mobile No,Customer Name,Address,Activation Date,ID Type
+00001,009800000001,Asha Demo,101 Sample Street Demo City,01-11-2025,Passport
+00002,+91 (98000) 00002,Rohan Sample,202 Test Road Fake Town,2025-11-15,Driver License
+00003,9.19E+11,Invalid Sci Notation,303 Mock Ave,05-12-2025,Passport
+00004,98000-ABCD,Invalid Letters,404 Fake Lane,10-12-2025,Voter ID
+00005,,Missing Phone,505 Dummy Blvd,15-12-2025,Passport
